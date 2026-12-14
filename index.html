@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>biscoito da sorte 🥠</title>
+<meta name="description" content="abra o seu biscoito da sorte do dia 🥠">
+<meta name="theme-color" content="#7a0f14">
+<!-- prévia quando o link é compartilhado (WhatsApp, Instagram, etc.) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="biscoito da sorte 🥠">
+<meta property="og:description" content="abra o seu biscoito e descubra a sua sorte de hoje">
+<meta property="og:url" content="https://nathaliafranca.github.io/biscoito-da-sorte/">
+<meta property="og:image" content="https://nathaliafranca.github.io/biscoito-da-sorte/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="um biscoito da sorte num prato de porcelana azul e branca, com lanternas vermelhas">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥠</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- filtros: "pincel" (linhas levemente tremidas, como tinta) e grão de papel de arroz -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="pincel"><feTurbulence id="turb" type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="1"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter>
+  <filter id="pincel-leve"><feTurbulence id="turb2" type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="1"/><feDisplacementMap in="SourceGraphic" scale="1.6"/></filter>
+  <filter id="grao-papel"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0"/></filter>
+  <symbol id="nuvem" viewBox="0 0 120 50"><!-- 祥云: nuvem auspiciosa em espiral -->
+    <path d="M10 38 C 2 38, 2 24, 14 24 C 12 12, 30 8, 36 18 C 40 6, 62 6, 64 20 C 70 12, 86 14, 84 26 C 96 24, 100 38, 88 38 Z M28 30 C 24 26, 30 20, 35 24 C 38 27, 34 31, 31 29 M60 30 C 56 25, 63 19, 68 24 C 71 28, 66 32, 63 29" />
+  </symbol>
+</svg>
+
+<div class="grao"></div>
+<div id="cenario" aria-hidden="true">
+  <!-- lanternas de papel penduradas -->
+  <div class="lanternas">
+    <svg class="lanterna l1" viewBox="0 0 60 130"><line x1="30" y1="0" x2="30" y2="24"/><rect x="21" y="22" width="18" height="7" rx="2" class="ouro"/><ellipse cx="30" cy="62" rx="27" ry="34" class="corpo"/><path d="M30 28 C 14 40, 14 84, 30 96 M30 28 C 46 40, 46 84, 30 96 M30 28 V 96" class="gomos"/><text x="30" y="70" class="ideo">福</text><rect x="21" y="95" width="18" height="7" rx="2" class="ouro"/><path d="M24 102 L22 126 M30 102 V128 M36 102 L38 126" class="franja"/></svg>
+    <svg class="lanterna l2" viewBox="0 0 60 130"><line x1="30" y1="0" x2="30" y2="24"/><rect x="21" y="22" width="18" height="7" rx="2" class="ouro"/><ellipse cx="30" cy="62" rx="27" ry="34" class="corpo"/><path d="M30 28 C 14 40, 14 84, 30 96 M30 28 C 46 40, 46 84, 30 96 M30 28 V 96" class="gomos"/><text x="30" y="70" class="ideo">吉</text><rect x="21" y="95" width="18" height="7" rx="2" class="ouro"/><path d="M24 102 L22 126 M30 102 V128 M36 102 L38 126" class="franja"/></svg>
+  </div>
+  <svg class="nuvem n1"><use href="#nuvem"/></svg>
+  <svg class="nuvem n2"><use href="#nuvem"/></svg>
+  <svg class="nuvem n3"><use href="#nuvem"/></svg>
+  <!-- montanhas em pintura de tinta (水墨), sumindo na névoa -->
+  <svg class="montanhas" viewBox="0 0 1200 300" preserveAspectRatio="none">
+    <path class="m3" d="M0 190 C 80 150, 140 120, 200 150 C 260 90, 330 70, 390 130 C 450 100, 520 110, 560 150 C 640 60, 720 50, 790 140 C 860 110, 930 100, 980 150 C 1050 90, 1120 100, 1200 140 V300 H0 Z"/>
+    <path class="m2" d="M0 230 C 90 190, 170 170, 240 210 C 320 150, 400 140, 470 200 C 560 170, 640 180, 700 215 C 780 160, 870 150, 940 205 C 1030 180, 1110 175, 1200 205 V300 H0 Z"/>
+    <path class="m1" d="M0 270 C 120 240, 230 235, 330 262 C 440 230, 560 228, 650 258 C 760 235, 880 236, 980 262 C 1060 248, 1140 246, 1200 258 V300 H0 Z"/>
+  </svg>
+</div>
+
+<main>
+  <header>
+    <h1>biscoito da sorte <span class="selo" title="福 · fú · sorte, bênção">福</span></h1>
+    <p class="data" id="data"></p>
+    <nav class="atalhos"><button id="btnSigno">🐉 <span id="signoTxt">qual o seu signo?</span></button><button id="btnCaixa">📜 minhas sortes</button></nav>
+  </header>
+
+  <button id="biscoito" aria-label="abrir o biscoito da sorte">
+    <svg viewBox="0 0 300 240" class="cookie">
+      <defs>
+        <!-- massa assada: clarinha no meio, mais tostada nas bordas -->
+        <radialGradient id="massa" cx=".42" cy=".36" r=".78"><stop offset="0" stop-color="#fde6ad"/><stop offset=".42" stop-color="#efbd6c"/><stop offset=".78" stop-color="#d4924a"/><stop offset="1" stop-color="#a9652b"/></radialGradient>
+        <linearGradient id="dentro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8f5020"/><stop offset=".7" stop-color="#b8763a"/><stop offset="1" stop-color="#d9a35c"/></linearGradient>
+        <path id="corpo" d="M36 172 C 22 96, 82 46, 150 46 C 218 46, 278 96, 264 172 C 244 184, 206 176, 186 156 C 174 141, 163 132, 150 132 C 137 132, 126 141, 114 156 C 94 176, 56 184, 36 172 Z"/>
+        <clipPath id="formato"><use href="#corpo"/></clipPath>
+        <!-- a quebra tem borda irregular -->
+        <clipPath id="esq"><polygon points="0,0 150,0 150,48 146,64 155,78 145,93 154,106 148,119 150,132 150,240 0,240"/></clipPath>
+        <clipPath id="dir"><polygon points="150,0 300,0 300,240 150,240 150,132 148,119 154,106 145,93 155,78 146,64 150,48"/></clipPath>
+        <g id="inteiro">
+          <use href="#corpo" fill="url(#massa)"/>
+          <g id="pintas" clip-path="url(#formato)"></g>
+          <path d="M116 154 C 127 141, 138 135, 150 135 C 162 135, 173 141, 184 154 C 174 150, 162 147, 150 147 C 138 147, 126 150, 116 154 Z" fill="url(#dentro)"/>
+          <path d="M54 160 C 78 132, 106 118, 134 120" class="vinco"/>
+          <path d="M246 160 C 222 132, 194 118, 166 120" class="vinco"/>
+          <path d="M150 50 C 147 78, 147 106, 150 130" class="vinco central"/>
+          <path d="M70 104 C 84 76, 108 60, 136 56" class="brilho"/>
+          <path d="M196 64 C 216 72, 232 88, 240 106" class="brilho fraco"/>
+          <use href="#corpo" class="contorno"/>
+        </g>
+      </defs>
+      <!-- prato de porcelana azul e branca (青花) -->
+      <g class="prato">
+        <ellipse cx="150" cy="200" rx="140" ry="27" class="prato-borda"/>
+        <ellipse cx="150" cy="199" rx="118" ry="20" class="prato-faixa"/>
+        <ellipse cx="150" cy="199" rx="74" ry="12" class="prato-centro"/>
+        <path d="M30 196 c 6 -8, 16 -8, 18 -2 c 1 4, -5 6, -7 2 M252 196 c 6 -8, 16 -8, 18 -2 c 1 4, -5 6, -7 2 M140 222 c 4 -6, 12 -6, 14 -1 c 1 3, -4 5, -6 2" class="prato-arabesco"/>
+        <ellipse cx="150" cy="184" rx="104" ry="11" class="sombra-prato"/>
+      </g>
+      <g class="voa">
+        <!-- o papelzinho espiando pra fora -->
+        <g class="espiando"><rect x="142" y="140" width="58" height="14" transform="rotate(28 142 140)"/><line x1="146" y1="150" x2="192" y2="175" /></g>
+        <g class="metade m-esq" clip-path="url(#esq)"><use href="#inteiro"/><path d="M150 48 L146 64 L155 78 L145 93 L154 106 L148 119 L150 132" class="miolo"/></g>
+        <g class="metade m-dir" clip-path="url(#dir)"><use href="#inteiro"/><path d="M150 48 L146 64 L155 78 L145 93 L154 106 L148 119 L150 132" class="miolo"/></g>
+        <path d="M150 48 L146 64 L155 78 L145 93 L154 106 L148 119 L150 132" class="racha"/>
+      </g>
+    </svg>
+    <span class="dica" id="dica">toque para abrir</span>
+  </button>
+
+  <article id="papel" hidden>
+    <p id="rotulo">✦ a sua sorte de hoje ✦</p>
+    <span class="carimbo" aria-hidden="true">运</span>
+    <p id="sorte"></p>
+    <p id="numeros"></p>
+  </article>
+
+  <div id="depois" hidden>
+    <div class="botoes"><button id="compartilhar">guardar / compartilhar</button><button id="outro" class="sec">🥠 abrir outro biscoito</button></div>
+    <p id="volte"></p>
+  </div>
+</main>
+
+<button id="som" aria-label="ligar ou desligar o som" title="som">🔊</button>
+
+<!-- signo do zodíaco chinês -->
+<dialog id="modalSigno">
+  <form method="dialog">
+    <h2>seu signo no zodíaco chinês</h2>
+    <p class="leve">o ano em que você nasceu decide o seu animal. Quem nasceu em janeiro ou no começo de fevereiro pode ser do signo do ano anterior, porque o ano chinês começa com a lua nova.</p>
+    <label>ano em que nasceu <input id="anoNasc" type="number" inputmode="numeric" min="1900" max="2100" placeholder="ex.: 1995"></label>
+    <div id="animais"></div>
+    <menu><button value="limpar" class="sec">não usar signo</button><button value="ok">pronto</button></menu>
+  </form>
+</dialog>
+
+<!-- caixinha das sortes -->
+<dialog id="modalCaixa">
+  <form method="dialog">
+    <h2>📜 suas sortes</h2>
+    <p class="leve" id="caixaResumo"></p>
+    <ol id="caixaLista"></ol>
+    <menu><button value="ok">fechar</button></menu>
+  </form>
+</dialog>
+
+<footer>
+  <details>
+    <summary><u>curiosidade</u></summary>
+    <p>o biscoito da sorte nasceu em confeitarias japonesas na Califórnia e ficou famoso em restaurantes chineses dos EUA. A estética aqui é uma homenagem à arte chinesa.</p>
+  </details>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
